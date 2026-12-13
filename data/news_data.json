@@ -1,9 +1,9 @@
 {
  "meta": {
   "name": "民政新闻助手",
-  "generated_at": "2026-12-12",
-  "total": 1322,
-  "updated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
+  "total": 1326,
+  "updated_at": "2026-12-13",
   "dimensions": [
    "养老服务",
    "婚姻登记",
@@ -17795,6 +17795,59 @@
    "labels": [
     "未成年人保护",
     "儿童"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "区城管局赴五华棉洋镇开展乡村振兴对口帮扶调研",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2026/12/12/5ce2b124bdbb465f98fc8ad21a7b06aa.html",
+   "category": "社会救助",
+   "extra_cats": [],
+   "labels": [
+    "社会救助"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "民生微实事｜东环街一小区儿童游乐区焕新，孩子玩得更安心",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2026/12/12/6bb3ef8950264ca8ba90da01fd108ebf.html",
+   "category": "未成年人保护",
+   "extra_cats": [],
+   "labels": [
+    "未成年人保护",
+    "儿童"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "汇聚青春志愿微光！区新造镇萤火书坞新时代文明实践特色阵地活动精彩纷呈",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2026/12/12/7acc62f235b4480f85cb0d2e45ee08fe.html",
+   "category": "社会组织",
+   "extra_cats": [],
+   "labels": [
+    "社会组织"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "长者玩转“沟通课”，区钟村街这个工作坊暖到心坎里",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2026/12/12/62e1324224f74a60af87fd2eefaa3165.html",
+   "category": "养老服务",
+   "extra_cats": [],
+   "labels": [
+    "养老服务"
    ],
    "summary": "",
    "note": "【新花城自动抓取】新花城频道"

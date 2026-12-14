@@ -1,9 +1,9 @@
 {
  "meta": {
   "name": "民政新闻助手",
-  "generated_at": "2026-12-13",
-  "total": 1326,
-  "updated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
+  "total": 1329,
+  "updated_at": "2026-12-14",
   "dimensions": [
    "养老服务",
    "婚姻登记",
@@ -17848,6 +17848,46 @@
    "extra_cats": [],
    "labels": [
     "养老服务"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "新造镇举办2026年第四季度惠民志愿服务活动",
+   "source": "区人民政府门户网站",
+   "link": "http://www.panyu.gov.cn/zwgk/zfxxgkml/xxgkml/zwdt/zjxx/xzzzf/content/post_11150597.html",
+   "category": "社会组织",
+   "extra_cats": [],
+   "labels": [
+    "社会组织"
+   ],
+   "summary": "12月10日，新造镇联合民盟区委员会、镇社工服务站、新造医院、交警五中队以及暨南大学四海书院在思贤村举办2026年第四季度惠民志愿服务活动。 活动期间，民盟文艺表演团队带来扬琴独奏《彩云追月》、汉族民间舞《沂蒙山小调》以及歌曲演唱《孤独的牧羊人》等节目，让群众沉浸式感受中华传统民乐舞蹈的典雅韵味与文化底蕴。活动现场提供健康科普、政策解读、便民咨询等暖心服务，设置文明出行知识宣传、“门前三包”责…",
+   "note": "【区政府网自动抓取】新造镇政府"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "“电力医生”走进大石敬老院，为用电设施做“体检”",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2026/12/12/713a103ec9574291b34d382e0cdbc76c.html",
+   "category": "养老服务",
+   "extra_cats": [],
+   "labels": [
+    "养老服务"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "儿童议事赋能基层治理！区石壁街这群“小股东”用画笔守护洁净家园",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2026/12/13/be9ee2b713ae4b93a9163f748fc661dd.html",
+   "category": "未成年人保护",
+   "extra_cats": [],
+   "labels": [
+    "未成年人保护",
+    "儿童"
    ],
    "summary": "",
    "note": "【新花城自动抓取】新花城频道"

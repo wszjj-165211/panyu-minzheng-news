@@ -1,9 +1,9 @@
 {
  "meta": {
   "name": "民政新闻助手",
-  "generated_at": "2027-01-01",
-  "total": 1434,
-  "updated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
+  "total": 1436,
+  "updated_at": "2027-01-02",
   "dimensions": [
    "养老服务",
    "婚姻登记",
@@ -19274,6 +19274,33 @@
    "labels": [
     "未成年人保护",
     "儿童"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "三晚好戏连台！南村镇员岗村举办敬老活动 百岁老人获赠金饭碗",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2027/01/01/d824b1aa757f43d180be2c41bc7dbac0.html",
+   "category": "养老服务",
+   "extra_cats": [],
+   "labels": [
+    "养老服务"
+   ],
+   "summary": "",
+   "note": "【新花城自动抓取】新花城频道"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "甜蜜开年 为8对新人集体颁证倡文明婚俗",
+   "source": "新花城",
+   "link": "https://huacheng.gz-cmc.com/pages/2027/01/01/2775604f07d743ccaa9f2ae77f1be989.html",
+   "category": "婚姻登记",
+   "extra_cats": [],
+   "labels": [
+    "婚姻登记",
+    "婚俗改革"
    ],
    "summary": "",
    "note": "【新花城自动抓取】新花城频道"
